@@ -22,7 +22,7 @@ On April 10th, a week after releasing the site, a link to /r/thebutton stats was
 
 As a result of this sustained increase in traffic, I decided to switch from an Apache backend, to an Nginx based system, using Gunicorn to power the site. By deploying a new Nginx server, I now had the ability to use the Apache server for development, or for proxying traffic to it with Nginx when I had to stop Gunicorn to push and test new features on the site. It meant that users on the website noticed no more interruption when I was adding new features or testing new technologies.
 
-On Monday, April 13th, almost two weeks after the button went live and ten days after creating the site, the site and my name were mentioned in The Guardians [article](http://www.theguardian.com/technology/2015/apr/13/what-is-the-button-reddit) on 'The Button', which again caused a sizeable spike in traffic to the site. However because of the migration to Nginx previously, the site remained stable with low loading times.
+On Monday, April 13th, almost two weeks after the button went live and ten days after creating the site, the site and my name were mentioned in The Guardian's [article](http://www.theguardian.com/technology/2015/apr/13/what-is-the-button-reddit) on 'The Button', which again caused a sizeable spike in traffic to the site. However because of the migration to Nginx previously, the site remained stable with low loading times.
 
 ***
 
