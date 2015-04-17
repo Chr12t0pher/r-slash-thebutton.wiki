@@ -26,4 +26,4 @@ On Monday, April 13th, almost two weeks after the button went live and ten days 
 
 ***
 
-__That's the story of /r/thebutton stats so far, however it is still developing so keep checking back for updates as they happen.__
+__That's the story of /r/thebutton stats so far, however it is still developing so keep checking back for updates as they happen. Check out the other pages on this wiki, use the sidebar on the top-right.__
