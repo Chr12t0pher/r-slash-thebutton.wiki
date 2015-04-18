@@ -1,5 +1,7 @@
-Welcome to the /r/thebutton stats wiki.
-
-This is mainly used to host historic information about the site, and to be used to give visitors to my [personal site](http://cstevens.biz) some information on the project.
-
-However feel free to look around if you want to learn more about whats going on behind the project.
+# Welcome
+You're viewing the documentation and information on [/r/thebutton stats](http://button.cstevens.me).
+***
+### Index:
+* __[[Newsroom|Newsroom]]__ - Links to articles the site has been included in.
+* __[[Technical Information|Technical Information]]__ - What the site runs on, and software used in development.
+* __[[Timeline of Events|Timeline of Events]]__ - Blog style write-up on the development of the site.
