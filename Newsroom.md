@@ -7,6 +7,7 @@ Notable and/or higher quality articles are in bold.
 * __[Time](http://time.com/3824852/reddit-button/)__
 * [Vox.com](http://www.vox.com/2015/4/10/8383165/reddit-button-explained)
 * [20 Minutes (French)](http://www.20minutes.fr/insolite/1589327-20150417-secrets-bouton-rouge-rend-fou-web-connus-novembre-plus-tard)
+* [El País (Spanish)](http://verne.elpais.com/verne/2015/05/11/articulo/1431336831_681912.html)
 * [Süddeutsche Zeitung (German)](http://www.sueddeutsche.de/digital/reddits-the-button-ein-knopf-sie-alle-zu-knechten-1.2443696)
 * [The Next Web](http://thenextweb.com/shareables/2015/04/10/so-whats-up-with-that-reddit-button-thats-driving-the-internet-bonkers/)
 * [Intl Business Times](http://www.ibtimes.com/what-reddit-button-no-one-knows-what-happens-when-clock-strikes-zero-1886287)
