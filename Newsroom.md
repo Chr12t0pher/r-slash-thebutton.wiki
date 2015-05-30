@@ -9,6 +9,7 @@ Notable and/or higher quality articles are in bold.
 * [20 Minutes (French)](http://www.20minutes.fr/insolite/1589327-20150417-secrets-bouton-rouge-rend-fou-web-connus-novembre-plus-tard)
 * [El País (Spanish)](http://verne.elpais.com/verne/2015/05/11/articulo/1431336831_681912.html)
 * [Süddeutsche Zeitung (German)](http://www.sueddeutsche.de/digital/reddits-the-button-ein-knopf-sie-alle-zu-knechten-1.2443696)
+* [NOS (Dutch)](http://nos.nl/op3/artikel/2038561-mysterieuze-the-button-op-reddit-is-bij-de-00-00-seconden.html)
 * [The Next Web](http://thenextweb.com/shareables/2015/04/10/so-whats-up-with-that-reddit-button-thats-driving-the-internet-bonkers/)
 * [Intl Business Times](http://www.ibtimes.com/what-reddit-button-no-one-knows-what-happens-when-clock-strikes-zero-1886287)
 * [Newser](http://www.newser.com/story/205548/reddit-dares-you-to-press-this-button.html)
